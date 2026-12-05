@@ -21,7 +21,7 @@ The subjects recur. My relationship with them changes.
 
 ## Music, Elsewhere
 
-This quarter, music from my album, *The Age of Discovery: The Dawn of the World*, became part of *Temasek: New Horizons*, a browser game made by a friend.
+This quarter, music from my album, *The Golden Age of Sail*, became part of *Temasek: New Horizons*, a browser game made by a friend.
 
 The game imagines a world of voyages, trade, and maritime fantasy around fourteenth-century Temasek and the Strait of Melaka. An album concerned with distant places has found its way into a place someone else built.
 
@@ -32,7 +32,7 @@ That has left me thinking about what it means to finish a work. I can decide whe
 Here, some of that work belongs to a friend, and some to whoever chooses to enter the world they created.
 
 [Play Temasek: New Horizons](https://aero.oops.wtf/p/temasek)<br>
-[Listen to The Age of Discovery: The Dawn of the World](https://soundcloud.com/seon-zhu/sets/9a45f26b-41f0-4eb1-85ee-fd161b41ce5a)
+[Listen to The Golden Age of Sail](https://soundcloud.com/seon-zhu/sets/9a45f26b-41f0-4eb1-85ee-fd161b41ce5a)
 
 ## Selected Essays
 
