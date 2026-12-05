@@ -44,8 +44,8 @@ social:
 menu:  
   - title:             Now
     url:               /now/
-  - title:             Essays
-    url:               /essays/
+  - title:             Journal
+    url:               /journal/
   - title:             Profile
     url:               /profile/
 

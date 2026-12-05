@@ -3,60 +3,50 @@ layout: page
 title: Profile
 heading: Seon Zhu
 description: >
-  Profile of Seon Zhu, Head of Business Development at Rock Bund Capital, with experience across global markets, crypto exchanges, quantitative trading, and financial infrastructure.
+  Work across markets, technology, writing, and music.
+hide_description: true
 menu: true
 order: 1
 ---
+I work across markets and technology. I also write and make music.
 
-Over the past decade, work has moved across traditional finance, crypto markets, quantitative trading, and financial infrastructure — exploring how technology reshapes capital, coordination, and human systems.
-
-Background includes roles at Binance, Bybit, Ant Group, Gate.io, and leading crypto trading firms, spanning derivatives, institutional business development, trading systems, product strategy, and market structure.
-
-Particular focus is placed on how artificial intelligence reshapes cognition, markets, and civilization — and how individuals can use AI to extend creativity, decision-making, and leverage.
-
-At Rock Bund Capital, current work centers on strategic partnerships, systematic trading expansion, and next-generation infrastructure connecting traditional finance, crypto networks, and machine intelligence.
-
-Ongoing exploration includes philosophy, systems thinking, spirituality, music, and digital culture.
-
-Thinking is deeply influenced by long-term technological cycles, human behavioral systems, and the evolving relationship between intelligence and capital.
-
----
-
+I am interested in how the systems we build shape the way we think, choose, and live.
 ## Areas of Focus
 
-- AI-native workflows & personal operating systems
-- Quantitative & systematic trading
-- Crypto market structure
-- Human-AI collaboration
-- Financial infrastructure
-- Systems thinking
-- Philosophy of technology
+- Market structure & liquidity
+- Financial infrastructure & market access
+- Quantitative trading
+- Trading research & validation
+- Capital allocation & risk
+- AI for research & creation
+- Music & sound
+- Technology, human behavior & meaning
 
 ---
 
 ## Selected Experience
 
-### Rock Bund Capital
-**Head of Business Development**  
+### [Rock Bund Capital](https://www.rockbundcapital.com/)
+**Head of Business Development**
 
 Strategic partnerships and ecosystem expansion across quantitative trading, liquidity infrastructure, institutional relationships, and AI-related initiatives.
 
-### Binance
+### [Binance](https://www.binance.com/)
 **Derivatives Business Development Manager**
 
 Institutional derivatives growth, strategic partnerships, and ecosystem expansion across global crypto markets.
 
-### Bybit
+### [Bybit](https://www.bybit.com/)
 **Principal Product Manager**
 
 Trading systems, product infrastructure, and derivatives platform optimization.
 
-### Gate.io
+### [Gate.io](https://www.gate.io/)
 **Product Specialist**
 
 Exchange products, trading experience, and market infrastructure.
 
-### Ant Group (MYbank)
+### [Ant Group (MYbank)](https://www.mybank.cn/)
 **Senior Test Development Engineer**
 
 Large-scale financial systems and digital banking infrastructure.

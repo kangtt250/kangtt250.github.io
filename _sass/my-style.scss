@@ -79,6 +79,75 @@
   padding-bottom: 2rem;
 }
 
+.selected-essays {
+  margin-top: 1.5rem;
+}
+
+.selected-essays article {
+  padding: 1.15rem 0 1.25rem;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.selected-essays article:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.selected-essays h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.08em;
+  line-height: 1.35;
+}
+
+.selected-essays p {
+  margin: 0;
+  opacity: 0.78;
+}
+
+.profile-page > p {
+  margin-bottom: 0.8rem;
+}
+
+.profile-page > hr {
+  margin: 1.75rem 0;
+}
+
+.profile-page > h2 {
+  margin: 2rem 0 0.8rem;
+}
+
+.profile-page > h3 {
+  margin: 1.35rem 0 0.15rem;
+  font-size: 1.08em;
+}
+
+.profile-page > h3 + p {
+  margin-bottom: 0.25rem;
+}
+
+.profile-page > h3 + p + p {
+  margin-bottom: 0;
+}
+
+.profile-page > ul {
+  margin-bottom: 1rem;
+}
+
+.profile-page > ul li {
+  margin-bottom: 0.3rem;
+}
+
+@media screen and (min-width: 40rem) {
+  .profile-page > h2:first-of-type + ul {
+    columns: 2;
+    column-gap: 1.5rem;
+  }
+
+  .profile-page > h2:first-of-type + ul li {
+    break-inside: avoid;
+  }
+}
+
 @media screen and (max-width: 30rem) {
   .sidebar {
     padding-bottom: 2rem;
